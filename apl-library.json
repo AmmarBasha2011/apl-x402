@@ -1,20 +1,20 @@
 {
-  "name": "x402",
-  "package": "x402",
-  "version": "1.0.0",
-  "title": "مكتبة x402 — مكتبة x402 للغة APL للغة APL",
-  "description": "مكتبة x402 للغة APL. كلمات عربية للغة APL تلف حزمة x402.",
-  "entry": "x402_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "x402"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "x402"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-x402"
+ "name": "x402",
+ "package": "x402",
+ "version": "1.0.0",
+ "title": "مكتبة x402 للغة APL",
+ "description": "مكتبة x402 للغة APL. كلمات عربية للغة APL تلف حزمة x402.",
+ "entry": "x402_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "x402"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "x402"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-x402"
 }
