@@ -3,7 +3,7 @@
  "package": "x402",
  "version": "1.0.0",
  "title": "مكتبة x402 للغة APL",
- "description": "مكتبة x402 للغة APL. كلمات عربية للغة APL تلف حزمة x402.",
+ "description": "مدفوعات بروتوكول x402 عبر HTTP بأسماء عربية: التدفّق والتسوية.",
  "entry": "x402_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
